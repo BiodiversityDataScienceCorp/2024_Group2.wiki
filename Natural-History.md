@@ -19,6 +19,9 @@ M. lucifugis have historically lived across the North American continent, sweepi
 
 Havens, A. 2006. "Myotis lucifugus" (On-line), Animal Diversity Web. 
 Accessed April 15, 2024  https://animaldiversity.org/accounts/Myotis_lucifugus/
+
 “Little Brown Bat (Myotis Lucifugus).” iNaturalist, [www.inaturalist.org/taxa/40346-Myotis-lucifugus](http://www.inaturalist.org/taxa/40346-Myotis-lucifugus). Accessed 15 Apr. 2024. 
+
 “Little Brown Myotis.” NatureServe Explorer 2.0, explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.100473/Myotis_lucifugus. Accessed 15 Apr. 2024. 
+
 “Little Brown Bat (Myotis Lucifugus): U.S. Fish & Wildlife Service.” FWS.Gov, www.fws.gov/species/little-brown-bat-myotis-lucifugus. Accessed 15 Apr. 2024.
