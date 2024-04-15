@@ -1,5 +1,5 @@
 # *Myotis lucifugus*
-Data Management Plan (Last Updated 2023-03-02)
+## Data Management Plan (Last Updated 2023-03-02)
 
 Types of Data and Code: Data is publically available open source observations (latitude/longitude), past and current environmental variable data, and climate forecast data. Data is acquired through a biodiversity data warehouse (GBIF https://www.gbif.org/) which aggregates data from various sources such as citizen science projects (e.g. iNaturalist), museums, and government databases. Environmental data is acquired through the bioclimatic variables provided by the WorldClim project (https://www.worldclim.org/data/bioclim.html). Analytic code will be created in R programming language based on current best practices (Wilson et al. 2017)(https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510).
 
