@@ -1,7 +1,7 @@
 SSA Project 
 Methods
 
-Study System: We evaluated the Little Brown Bat (Myotis lucifugus: Vespertilionidae). This is a common species found in the North American region. See [our natural history document](https://docs.google.com/document/d/1kfys0daF3_hBL8g9jEoH115ofZ1OhjC3iP-WSvacFu8/edit?usp=sharing) for more information. 
+Study System: We evaluated the Little Brown Bat (*Myotis lucifugus: Vespertilionidae*). This is a common species found in the North American region. See [our natural history document](https://docs.google.com/document/d/1kfys0daF3_hBL8g9jEoH115ofZ1OhjC3iP-WSvacFu8/edit?usp=sharing) for more information. 
 
 Data Acquisition: We obtained species occurrence records from GBIF on February 20th, 2024 (update when completed w/ project). Climate data was the WorldClim version 2.1 climate data for 1970-2000 (released Jan 2020) at 2.5 minute resolution queried on March 12, 2024. These are monthly climate data for minimum, mean, and maximum temperature, precipitation, solar radiation, wind speed, water vapor pressure, and for total precipitation. There are also 19 bioclimatic variables representing annual trends (e.g. mean annual temperature, annual precipitation), seasonality (e.g. annual range in temperature and precipitation), and extreme or limiting environmental factors (e.g. temperature of the coldest and warmest month, and precipitation of the wet and dry quarters). A quarter is a period of three months (0.25 of the year). See [our raw data](https://raw.githubusercontent.com/BiodiversityDataScienceCorp/2024_Group2/main/data/rawData.csv) for more information. 
 
